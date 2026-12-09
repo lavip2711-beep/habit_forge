@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | HabitForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+    <h2 class="logo">🔥 HabitForge</h2>
+    <nav>
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="habit.html">🎯 My Habits</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="profile.html" class="active">👤 Profile</a>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+</aside>
+
+        <main class="content">
+            <h1>My Profile 👤</h1>
+            <p>Your personal habit journey.</p>
+
+            <section class="card profile-card">
+                <div class="profile-avatar" id="profileAvatar">U</div>
+                <h2 id="profileName">User Name</h2>
+                <p id="profileEmail">user@email.com</p>
+            </section>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h3>⭐ Total XP</h3>
+                    <h2 id="profileXP">0</h2>
+                </div>
+                <div class="card">
+                    <h3>🏆 Current Level</h3>
+                    <h2 id="profileLevel">1</h2>
+                </div>
+                <div class="card">
+                    <h3>🎯 Total Habits</h3>
+                    <h2 id="profileHabits">0</h2>
+                </div>
+            </div>
+
+            <section class="card">
+                <h2>Account Settings</h2>
+                <button class="btn" onclick="logout()">Logout</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

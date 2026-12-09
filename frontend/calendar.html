@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar | HabitForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+    <h2 class="logo">🔥 HabitForge</h2>
+    <nav>
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="habit.html">🎯 My Habits</a>
+        <a href="calendar.html" class="active">📅 Calendar</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+</aside>
+
+        <main class="content">
+            <h1>Habit Calendar 📅</h1>
+            <p>See your habit completion history.</p>
+
+            <section class="card">
+                <div class="calendar-heading">
+                    <button id="prevMonth" class="btn">←</button>
+                    <h2 id="monthTitle">Month</h2>
+                    <button id="nextMonth" class="btn">→</button>
+                </div>
+
+                <div class="calendar-grid" id="calendarGrid"></div>
+                <p class="calendar-legend">🟢 Completed habits</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

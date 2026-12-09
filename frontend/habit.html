@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Habits | HabitForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+    <h2 class="logo">🔥 HabitForge</h2>
+    <nav>
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="habit.html" class="active">🎯 My Habits</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+</aside>
+
+        <main class="content">
+            <h1>My Habits 🎯</h1>
+            <p>Create your routine and stay consistent.</p>
+
+            <section class="card">
+                <h2>Add New Habit</h2>
+                
+<form id="habitForm" class="habit-form">
+
+    <label for="habitInput">Habit Name</label>
+    <input type="text" id="habitInput"
+           placeholder="Example: Read for 30 minutes"
+           maxlength="150" required>
+
+    <label for="habitDescription">Description</label>
+    <textarea id="habitDescription"
+              placeholder="Describe your habit..."
+              rows="3"></textarea>
+
+    <label for="habitFrequency">Frequency</label>
+    <select id="habitFrequency" required>
+        <option value="Daily">Daily</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Monthly">Monthly</option>
+    </select>
+
+    <button type="submit" class="btn">+ Add Habit</button>
+
+</form>
+
+            </section>
+
+            <section class="card">
+                <h2>Your Daily Habits</h2>
+                <div id="habitList"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

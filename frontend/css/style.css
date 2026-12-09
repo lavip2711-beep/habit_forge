@@ -1,0 +1,1270 @@
+
+/* =================================
+   HABITFORGE - COMPLETE CSS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #6c63ff;
+    --dark-purple: #5148e5;
+    --green: #00c9a7;
+    --dark: #20243a;
+    --gray: #73778b;
+    --light: #f5f6fc;
+    --white: #ffffff;
+    --red: #ff5c70;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+input {
+    font-family: inherit;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--gray);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: var(--purple);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-purple);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--purple);
+    border: 2px solid var(--purple);
+}
+
+.btn-outline:hover {
+    background: var(--purple);
+    color: white;
+}
+
+/* HOME PAGE */
+
+.hero {
+    min-height: 520px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(135deg, #eeeeff, #e3fff7);
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    color: var(--gray);
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    font-size: 140px;
+    text-align: center;
+}
+
+.features {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: var(--gray);
+    margin-bottom: 35px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    font-size: 40px;
+}
+
+.feature-card h3 {
+    margin: 15px 0 10px;
+}
+
+.feature-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* LOGIN AND REGISTER */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #eeeeff, #e3fff7);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.10);
+}
+
+.auth-card h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.auth-card p {
+    text-align: center;
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddfea;
+    border-radius: 9px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(108,99,255,0.1);
+}
+
+.auth-card .btn {
+    width: 100%;
+}
+
+.auth-link {
+    margin-top: 20px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: var(--purple);
+    font-weight: 600;
+}
+
+.message {
+    text-align: center;
+    margin-top: 12px;
+    color: var(--red);
+    font-size: 13px;
+}
+
+/* DASHBOARD LAYOUT */
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background: white;
+    padding: 28px 18px;
+    box-shadow: 3px 0 15px rgba(0,0,0,0.04);
+}
+
+.sidebar .logo {
+    display: block;
+    margin: 0 10px 35px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px 15px;
+    border-radius: 9px;
+    color: var(--gray);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #eeeeff;
+    color: var(--purple);
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    gap: 15px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+}
+
+.topbar p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+    background: linear-gradient(120deg, #6c63ff, #928bff);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.welcome-card h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+/* STATS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 23px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: var(--gray);
+    font-weight: 500;
+}
+
+.stat-card h2 {
+    color: var(--purple);
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+/* PROGRESS */
+
+.progress-card,
+.habits-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.progress-card h3,
+.habits-section h3 {
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #eeeeF5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--purple), var(--green));
+    transition: width 0.4s;
+}
+
+.progress-text {
+    display: block;
+    margin-top: 10px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* HABITS */
+
+.habit-form {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0 25px;
+}
+
+.habit-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #dddfea;
+    border-radius: 9px;
+    outline: none;
+}
+
+.habit-form input:focus {
+    border-color: var(--purple);
+}
+
+.habit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.habit-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.habit-item span {
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.habit-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.complete-btn,
+.delete-btn {
+    border: none;
+    padding: 9px 13px;
+    border-radius: 7px;
+    color: white;
+    font-size: 12px;
+}
+
+.complete-btn {
+    background: var(--green);
+}
+
+.complete-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.delete-btn {
+    background: var(--red);
+}
+
+/* CALENDAR */
+
+.calendar-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    gap: 10px;
+}
+
+.calendar-header button {
+    border: none;
+    background: #eeeeff;
+    color: var(--purple);
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-day {
+    min-height: 70px;
+    padding: 9px;
+    background: #f7f7fc;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.calendar-day.today {
+    background: #eeeeff;
+    border: 2px solid var(--purple);
+    color: var(--purple);
+    font-weight: 700;
+}
+
+.calendar-day.completed {
+    background: #dcfff5;
+    color: #008d70;
+}
+
+.calendar-weekday {
+    text-align: center;
+    padding: 10px 2px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gray);
+}
+
+/* PROFILE */
+
+.profile-card {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 17px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #eeeeff;
+    color: var(--purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin: 0 auto 18px;
+}
+
+.profile-card p {
+    color: var(--gray);
+    margin-bottom: 12px;
+}
+
+.profile-info {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: left;
+}
+
+.profile-info p {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .hero-image {
+        font-size: 90px;
+    }
+
+    .feature-grid,
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .sidebar .logo {
+        margin: 5px 8px 15px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .content {
+        padding: 20px 15px;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .habit-form {
+        flex-direction: column;
+    }
+
+    .habit-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .calendar-card {
+        padding: 12px;
+    }
+
+    .calendar-grid {
+        gap: 4px;
+    }
+
+    .calendar-day {
+        min-height: 45px;
+        padding: 5px;
+        font-size: 11px;
+    }
+
+    .profile-card {
+        padding: 25px 18px;
+    }
+}
+
+/* =====================================
+   HABITFORGE - PREMIUM GAMING THEME
+===================================== */
+
+:root {
+    --purple: #9878ff;
+    --dark-purple: #7655ef;
+    --green: #32e6b2;
+    --dark: #100e20;
+    --gray: #aaa5c1;
+    --light: #19162c;
+    --white: #211d38;
+}
+
+body {
+    background: #100e20;
+    color: #f7f4ff;
+}
+
+/* Navbar */
+
+.navbar {
+    background: #19162c;
+    border-bottom: 1px solid #30294b;
+    box-shadow: 0 5px 25px #00000035;
+}
+
+.logo {
+    color: #a68aff;
+}
+
+.nav-links a {
+    color: #c3bdd9;
+}
+
+/* Buttons */
+
+.btn {
+    background: linear-gradient(135deg, #9878ff, #7048ef);
+    box-shadow: 0 5px 18px #805cff45;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ad96ff, #825fff);
+    box-shadow: 0 5px 25px #805cff70;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #9878ff;
+    color: #bcaaff;
+}
+
+/* Home page */
+
+.hero {
+    background:
+        radial-gradient(circle at 80% 30%, #573c9d55, transparent 35%),
+        linear-gradient(135deg, #17132c, #100e20);
+    color: white;
+}
+
+.hero h1 {
+    color: white;
+}
+
+.hero h1 span {
+    color: #ad96ff;
+}
+
+.hero p {
+    color: #bbb5d0;
+}
+
+.hero-image {
+    filter: drop-shadow(0 0 25px #9878ff70);
+}
+
+.features {
+    background: #100e20;
+}
+
+.section-title {
+    color: #ffffff;
+}
+
+.section-subtitle {
+    color: #aaa5c1;
+}
+
+.feature-card {
+    background: linear-gradient(145deg, #25203e, #19162c);
+    border: 1px solid #393052;
+    box-shadow: 0 10px 30px #00000035;
+}
+
+.feature-card h3 {
+    color: white;
+}
+
+.feature-card p {
+    color: #aaa5c1;
+}
+
+.feature-icon {
+    filter: drop-shadow(0 0 10px #9878ff);
+}
+
+/* Login and Register */
+
+.auth-container {
+    background:
+        radial-gradient(circle at 20% 20%, #6946b755, transparent 35%),
+        #100e20;
+}
+
+.auth-card {
+    background: #211d38;
+    border: 1px solid #393052;
+    box-shadow: 0 15px 50px #00000065;
+}
+
+.auth-card h2 {
+    color: white;
+}
+
+.auth-card p {
+    color: #aaa5c1;
+}
+
+.form-group label {
+    color: #e6e0ff;
+}
+
+.form-group input,
+.habit-form input {
+    background: #151228;
+    border: 1px solid #393052;
+    color: white;
+}
+
+.form-group input::placeholder,
+.habit-form input::placeholder {
+    color: #89829f;
+}
+
+.form-group input:focus,
+.habit-form input:focus {
+    border-color: #9878ff;
+    box-shadow: 0 0 15px #9878ff35;
+}
+
+.auth-link {
+    color: #aaa5c1;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background: #19162c;
+    border-right: 1px solid #30294b;
+    box-shadow: 5px 0 25px #00000030;
+}
+
+.sidebar nav a {
+    color: #aaa5c1;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: linear-gradient(90deg, #7655ef35, #7655ef10);
+    color: #b69eff;
+    border-left: 3px solid #9878ff;
+}
+
+/* Main content */
+
+.content {
+    background:
+        radial-gradient(circle at 90% 0%, #6546a522, transparent 28%),
+        #100e20;
+}
+
+.topbar h1 {
+    color: white;
+}
+
+.topbar p {
+    color: #aaa5c1;
+}
+
+/* Welcome card */
+
+.welcome-card {
+    background:
+        radial-gradient(circle at 90% 20%, #ffffff30, transparent 35%),
+        linear-gradient(120deg, #7655ef, #4930a8);
+    box-shadow: 0 12px 35px #7655ef35;
+}
+
+.welcome-card h2 {
+    color: white;
+}
+
+/* Stats */
+
+.stats-grid .stat-card {
+    background: linear-gradient(145deg, #25203e, #19162c);
+    border: 1px solid #393052;
+    box-shadow: 0 8px 25px #00000035;
+}
+
+.stat-card h3 {
+    color: #aaa5c1;
+}
+
+.stat-card h2 {
+    color: #ad96ff;
+    text-shadow: 0 0 15px #9878ff55;
+}
+
+/* Progress */
+
+.progress-card,
+.habits-section {
+    background: #211d38;
+    border: 1px solid #393052;
+    box-shadow: 0 8px 25px #00000035;
+}
+
+.progress-card h3,
+.habits-section h3 {
+    color: white;
+}
+
+.progress-bar {
+    background: #393052;
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, #9878ff, #32e6b2);
+    box-shadow: 0 0 15px #9878ff70;
+}
+
+/* Habit cards */
+
+.habit-item {
+    background: #25203e;
+    border: 1px solid #393052;
+    color: white;
+    box-shadow: 0 5px 18px #00000030;
+    transition: 0.3s;
+}
+
+.habit-item:hover {
+    border-color: #9878ff;
+    transform: translateY(-3px);
+}
+
+.complete-btn {
+    background: linear-gradient(135deg, #16b98d, #32e6b2);
+    color: #101b23;
+    font-weight: 600;
+}
+
+.delete-btn {
+    background: #e84d72;
+}
+
+/* Calendar */
+
+.calendar-card {
+    background: #211d38;
+    border: 1px solid #393052;
+}
+
+.calendar-header h2 {
+    color: white;
+}
+
+.calendar-header button {
+    background: #352b56;
+    color: #c0adff;
+}
+
+.calendar-day {
+    background: #19162c;
+    color: #e6e0ff;
+    border: 1px solid #30294b;
+}
+
+.calendar-day.today {
+    background: #7655ef35;
+    border: 2px solid #9878ff;
+    color: white;
+    box-shadow: 0 0 12px #9878ff40;
+}
+
+.calendar-day.completed {
+    background: #0f493e;
+    color: #5df0c2;
+    border-color: #247d67;
+}
+
+.calendar-weekday {
+    color: #aaa5c1;
+}
+
+/* Profile */
+
+.profile-card {
+    background: #211d38;
+    border: 1px solid #393052;
+    box-shadow: 0 10px 30px #00000040;
+}
+
+.profile-card h2 {
+    color: white;
+}
+
+.profile-card p {
+    color: #aaa5c1;
+}
+
+.profile-avatar {
+    background: linear-gradient(135deg, #9878ff, #32e6b2);
+    color: #17132c;
+    box-shadow: 0 0 25px #9878ff65;
+}
+
+.profile-info {
+    border-color: #393052;
+}
+
+.profile-info p {
+    color: #d5cfea;
+    border-color: #393052;
+}
+
+/* Footer */
+
+footer {
+    color: #aaa5c1;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .sidebar {
+        background: #19162c;
+    }
+
+    .sidebar nav a {
+        border-left: none;
+    }
+
+    .sidebar nav a.active {
+        border-left: none;
+        border-bottom: 2px solid #9878ff;
+    }
+}
+/* Habit Form - Purple Theme */
+.habit-form input,
+.habit-form textarea,
+.habit-form select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    background: #24143f;
+    color: #ffffff;
+    border: 1px solid #8054c7;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+.habit-form input::placeholder,
+.habit-form textarea::placeholder {
+    color: #b9a6d8;
+}
+
+.habit-form input:focus,
+.habit-form textarea:focus,
+.habit-form select:focus {
+    border-color: #b58aff;
+    box-shadow: 0 0 8px rgba(181, 138, 255, 0.4);
+}
+
+.habit-form select option {
+    background: #24143f;
+    color: #ffffff;
+}
+/* ===== HABIT FORM SIZE FIX ===== */
+
+.habit-form {
+    display: grid !important;
+    grid-template-columns:
+        80px
+        minmax(180px, 0.9fr)
+        90px
+        minmax(280px, 1.5fr)
+        90px
+        minmax(200px, 1fr)
+        95px !important;
+
+    gap: 12px !important;
+    align-items: center !important;
+    width: 100%;
+}
+
+/* Habit Name */
+.habit-form input {
+    width: 100% !important;
+    min-width: 0;
+    height: 52px !important;
+    box-sizing: border-box;
+}
+
+/* Description */
+.habit-form textarea {
+    width: 100% !important;
+    min-width: 0;
+    height: 84px !important;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Frequency */
+.habit-form select {
+    width: 100% !important;
+    min-width: 0;
+    height: 52px !important;
+    box-sizing: border-box;
+}
+
+/* Labels */
+.habit-form label {
+    font-size: 16px;
+}
+
+/* Mobile Screen */
+@media (max-width: 900px) {
+    .habit-form {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .habit-form label,
+    .habit-form input,
+    .habit-form textarea,
+    .habit-form select,
+    .habit-form button {
+        grid-column: span 2;
+    }
+}
+
+/* =================================
+   FINAL LAYOUT FIX
+================================= */
+
+/* SIDEBAR LINKS - ONE BELOW ANOTHER */
+.sidebar nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    width: 100%;
+}
+
+.sidebar nav a {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 15px !important;
+}
+
+/* LOGIN AND REGISTER FORM */
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+}
+
+.auth-card .form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.auth-card .form-group label {
+    display: block;
+    width: 100%;
+    margin-bottom: 7px;
+}
+
+.auth-card .form-group input {
+    display: block;
+    width: 100%;
+    height: 48px;
+}
+
+/* LOGIN AND REGISTER BUTTON */
+.auth-card form button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* KEEP SIDEBAR VERTICAL ON MOBILE TOO */
+@media (max-width: 650px) {
+    .sidebar nav {
+        flex-direction: column !important;
+    }
+}
+/* LOGIN FORM VERTICAL FIX */
+
+.auth-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.auth-card > h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.auth-card > label {
+    display: block;
+}
+
+.auth-card input {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.auth-card .form-group {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+}
+
+.sidebar nav a {
+    display: block;
+    width: 100%;
+}

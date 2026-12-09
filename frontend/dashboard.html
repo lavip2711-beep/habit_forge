@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | HabitForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        
+<aside class="sidebar">
+    <h2 class="logo">🔥 HabitForge</h2>
+
+    <nav>
+        <a href="dashboard.html" class="active">🏠 Dashboard</a>
+        <a href="habit.html">🎯 My Habits</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+</aside>
+
+
+        <main class="content">
+            <h1>Welcome, <span id="userName">User</span>! 👋</h1>
+            <p>Your journey to a better life starts today.</p>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h3>⭐ Total XP</h3>
+                    <h2 id="xp">0</h2>
+                </div>
+                <div class="card">
+                    <h3>🏆 Level</h3>
+                    <h2 id="level">1</h2>
+                </div>
+                <div class="card">
+                    <h3>🎯 Total Habits</h3>
+                    <h2 id="totalHabits">0</h2>
+                </div>
+                <div class="card">
+                    <h3>✅ Completed Today</h3>
+                    <h2 id="completedToday">0</h2>
+                </div>
+            </div>
+
+            <section class="card">
+                <h2>Daily Progress</h2>
+                <div class="progress-track">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <p id="progressText">0% completed</p>
+            </section>
+
+            <section class="card">
+                <h2>Today's Habits</h2>
+                <div id="dashboardHabits"></div>
+                <a href="habit.html" class="btn">Manage Habits</a>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
